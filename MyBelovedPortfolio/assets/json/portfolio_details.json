@@ -81,6 +81,33 @@
                     "assets/img/portfolio/pod042-icon.jpg",
                     "assets/img/portfolio/pod042-chat.jpg"
                 ]
+            },
+            {
+                "id": 7,
+                "title": "Liver Tumor Segmentation",
+                "description": "A graduation project by a team of four that helps doctors outline liver tumors in CT scans. The doctor clicks a tumor once and the system outlines it, combining adaptive thresholding, Mask R-CNN and YOLO. The outlines then become training data for a model that finds liver tumors with no manual input.",
+                "short": "Liver Tumor AI",
+                "tagline": "Medical image segmentation",
+                "tech": "Computer vision / Deep learning",
+                "color": "#3fb5a8",
+                "images": [
+                    "assets/img/portfolio/liver-home.jpg"
+                ],
+                "github": "https://github.com/jiawei110/liver-tumor-segmentation"
+            },
+            {
+                "id": 8,
+                "title": "Bullet Hell Game",
+                "description": "A single-player bullet hell game built with SFML in an object-oriented design, inspired by the Touhou Project. Mathematical formulas drive the bullet paths and the way characters move.",
+                "short": "Bullet Hell",
+                "tagline": "Danmaku shooter",
+                "tech": "SFML",
+                "color": "#9a6fd0",
+                "images": [
+                    "assets/img/portfolio/bullet-hell-play.jpg",
+                    "assets/img/portfolio/bullet-hell-end.jpg"
+                ],
+                "github": "https://github.com/jiawei110/sfml-bullet-hell"
             }
         ]
     }
