@@ -1,0 +1,135 @@
+/* Video shelf in the Portfolio section */
+.shelf {
+  background: #0c0908;
+  color: #e9ded5;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.shelf-stage {
+  position: relative;
+  height: clamp(380px, 66vh, 680px);
+  overflow: hidden;
+}
+#shelf-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  cursor: grab;
+}
+/* Vignette and scan lines, drawn over the scene */
+.shelf-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(rgba(0, 0, 0, 0.09) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at center, transparent 45%, rgba(8, 4, 3, 0.78) 100%);
+}
+.shelf-heading {
+  position: absolute;
+  z-index: 1;
+  top: 1rem;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  color: #fff;
+  font-weight: 800;
+  text-shadow: 0 2px 6px #000;
+  pointer-events: none;
+}
+.shelf-heading::after {
+  content: "";
+  display: block;
+  width: 0;
+  margin: 0.3rem auto 0;
+  border: 7px solid transparent;
+  border-top-color: #fff;
+  border-bottom: 0;
+}
+.shelf-panel {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+  border-top: 2px solid var(--tape, #bd5d38);
+}
+.shelf-info {
+  flex: 1;
+  min-width: 0;
+  min-height: 11.5rem;
+  text-align: center;
+}
+.shelf-info h3 {
+  color: #fff;
+  margin-bottom: 0.5rem;
+  overflow-wrap: anywhere;
+}
+.shelf-info p {
+  max-width: 44rem;
+  margin: 0 auto 0.75rem;
+}
+.shelf-info .shelf-count {
+  margin-bottom: 0.25rem;
+  font-size: 0.85rem;
+  color: #b7a79c;
+}
+.shelf-info a {
+  color: #ffb08c;
+  font-weight: 800;
+}
+.shelf-button {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid #5c4a40;
+  border-radius: 50%;
+  background: #1d1613;
+  color: #fff;
+  font-size: 1.75rem;
+  line-height: 1;
+}
+.shelf-button:hover {
+  background: #3a2a23;
+}
+.shelf-button:focus-visible,
+.shelf-info a:focus-visible {
+  outline: 3px solid #ffb08c;
+  outline-offset: 2px;
+}
+.shelf-help {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0 1rem 1rem;
+  font-size: 0.85rem;
+  color: #b7a79c;
+}
+
+/* Shown instead of the shelf when WebGL is not available */
+.project-cards:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+.project-cards img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #14100e;
+  margin-bottom: 0.75rem;
+}
+@media (max-width: 575px) {
+  .shelf-panel {
+    gap: 0.5rem;
+    padding: 1rem 0.5rem;
+  }
+  .shelf-button {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+}

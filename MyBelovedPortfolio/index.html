@@ -16,6 +16,7 @@
         <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
+        <link href="css/portfolio.css" rel="stylesheet" />
     </head>
     <body id="page-top">
         <!-- Navigation-->
@@ -278,15 +279,30 @@
             <section class="resume-section" id="portfolio">
                 <div class="resume-section-content">
                     <h2 class="mb-5">Portfolio</h2>
-                    <p>Press <kbd>A</kbd> and <kbd>D</kbd> to switch projects, and the space bar to hide or show the details.</p>
-                    <canvas id="glCanvas" style="width:105%"></canvas>
-                    <h2 id="portfolio-title" class="mb-5" style="text-align: center;padding-left: 6%;">Title</h2>
-                    <p id="portfolio-description" style="text-align: center;padding-left: 6%;display:block;">
-                        Description
-                    </p>
-                    <ul class="list-inline dev-icons" style="text-align: center;padding-left: 6%;">
-                        <li class="list-inline-item" id="portfolio-github-icon" style="display:block"><a href="#portfolio" id="portfolio-github-link"><i class="fab fa-github"></i></a></li>
-                    </ul>
+                    <div class="shelf" id="shelf">
+                        <div class="shelf-stage" id="shelf-stage">
+                            <canvas id="shelf-canvas" aria-hidden="true"></canvas>
+                            <p class="shelf-heading" id="shelf-heading" aria-hidden="true"></p>
+                        </div>
+                        <div class="shelf-panel">
+                            <button type="button" class="shelf-button" id="shelf-prev" aria-label="Previous project">&lsaquo;</button>
+                            <div class="shelf-info" id="shelf-info" aria-live="polite">
+                                <p class="shelf-count" id="shelf-count"></p>
+                                <h3 id="shelf-title">Loading projects…</h3>
+                                <div id="shelf-details">
+                                    <p id="shelf-description"></p>
+                                    <a id="shelf-link" target="_blank" rel="noopener" hidden>View on GitHub</a>
+                                </div>
+                            </div>
+                            <button type="button" class="shelf-button" id="shelf-next" aria-label="Next project">&rsaquo;</button>
+                        </div>
+                        <p class="shelf-help">
+                            <span><kbd>A</kbd> <kbd>D</kbd> or click a tape to switch</span>
+                            <span><kbd>Space</kbd> or click the box to open and close</span>
+                            <span>Drag to turn it</span>
+                        </p>
+                    </div>
+                    <div class="project-cards" id="project-cards" hidden></div>
                 </div>
             </section>
 
@@ -295,6 +311,6 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
-        <script type="module" src="bookshelf.js"></script>
+        <script type="module" src="js/portfolio.js"></script>
     </body>
 </html>

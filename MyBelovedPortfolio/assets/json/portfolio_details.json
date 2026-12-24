@@ -7,37 +7,80 @@
                 "id": 1,
                 "title": "CodeTrial (open source)",
                 "description": "CodeTrial is a live technical interview simulator. I added selectable interviewer avatars that load before the interview starts, a check that catches wrong avatar settings before a pull request is merged, and fixes to the C and C++ judges for graph problems.",
-                "github": "https://github.com/sysprog21/codetrial/pulls?q=is%3Apr+author%3Ajiawei110"
+                "github": "https://github.com/sysprog21/codetrial/pulls?q=is%3Apr+author%3Ajiawei110",
+                "short": "CodeTrial",
+                "tagline": "Open source",
+                "tech": "Rust / JavaScript",
+                "color": "#e8743b",
+                "images": [
+                    "assets/img/portfolio/codetrial.jpg"
+                ]
             },
             {
                 "id": 2,
                 "title": "Shoot-Guy",
                 "description": "A 3D stealth game made in Unity by a team of three. I built the state-machine decisions of the guards and the target, their vision and hearing, A* and Dijkstra pathfinding, path following, and steering.",
-                "github": "https://github.com/jiawei110/Shoot-Guy-Guard-and-Target-AI-Systems-for-Hitman-Style-Gameplay"
+                "github": "https://github.com/jiawei110/Shoot-Guy-Guard-and-Target-AI-Systems-for-Hitman-Style-Gameplay",
+                "short": "Shoot-Guy",
+                "tagline": "Stealth game AI",
+                "tech": "Unity / C#",
+                "color": "#d8433a",
+                "images": [
+                    "assets/img/portfolio/shoot-guy.jpg"
+                ]
             },
             {
                 "id": 3,
                 "title": "Pipelined MIPS CPU Simulator",
                 "description": "A C++ simulator of a five-stage MIPS pipeline. It prints the stage and control signals of every instruction in each clock cycle.",
-                "github": "https://github.com/jiawei110/pipelined-MIPS-CPU-Simulator"
+                "github": "https://github.com/jiawei110/pipelined-MIPS-CPU-Simulator",
+                "short": "MIPS CPU Simulator",
+                "tagline": "Five-stage pipeline",
+                "tech": "C++",
+                "color": "#e0a93b",
+                "images": [
+                    "assets/img/portfolio/mips-pipeline.jpg"
+                ]
             },
             {
                 "id": 4,
                 "title": "Fake Pokémon",
                 "description": "A 2D role-playing game made in Unity, inspired by Pokémon Emerald, which I played as a child. Fight characters in turn-based battles, buy weapons at the market, and recover at the \"human\" center.",
-                "github": "https://github.com/jiawei110/Unity_2D_FakePokemon"
+                "github": "https://github.com/jiawei110/Unity_2D_FakePokemon",
+                "short": "Fake Pokémon",
+                "tagline": "2D role-playing game",
+                "tech": "Unity / C#",
+                "color": "#58a867",
+                "images": [
+                    "assets/img/portfolio/fake-pokemon-battle.jpg",
+                    "assets/img/portfolio/fake-pokemon-town.jpg"
+                ]
             },
             {
                 "id": 5,
                 "title": "Local Database System",
                 "description": "A desktop database manager written in Python and PyQt5, modelled on phpMyAdmin. It manages databases, tables and rows, imports CSV files, and runs basic SQL statements.",
-                "github": "https://github.com/jiawei110/local_Database_System"
+                "github": "https://github.com/jiawei110/local_Database_System",
+                "short": "Local Database",
+                "tagline": "Desktop SQL manager",
+                "tech": "Python / PyQt5",
+                "color": "#4c93c4",
+                "images": [
+                    "assets/img/portfolio/database.jpg"
+                ]
             },
             {
                 "id": 6,
-                "title": "Pod042_Discord_Bot",
-                "description": "I developed a Discord bot inspired by Pod042 from NieR: Automata, which is how the project got its name. Utilizing Coqui-AI, Gemini, and FFmpeg, this bot can instantly respond to text messages in chatrooms and generate speech with a distinct tone. Users can choose between two character modes: Pod042 or Operator 6O, each featuring unique speech styles and personalities, staying true to their in-game counterparts. The bot supports both English and Japanese, offering an immersive interaction experience.If you're interested, feel free to check it out! Note: You must create your own Discord bot and obtain a Gemini API key before using this project.",
-                "github": "https://github.com/jiawei110/Pod042_Discord_Bot"
+                "title": "Pod042 Discord Bot",
+                "description": "I developed a Discord bot inspired by Pod042 from NieR: Automata, which is how the project got its name. Utilizing Coqui-AI, Gemini, and FFmpeg, this bot can instantly respond to text messages in chatrooms and generate speech with a distinct tone. Users can choose between two character modes: Pod042 or Operator 6O, each featuring unique speech styles and personalities, staying true to their in-game counterparts. The bot supports both English and Japanese, offering an immersive interaction experience.",
+                "short": "Pod042",
+                "tagline": "Discord voice bot",
+                "tech": "Python / Gemini / TTS",
+                "color": "#d9829a",
+                "images": [
+                    "assets/img/portfolio/pod042-icon.jpg",
+                    "assets/img/portfolio/pod042-chat.jpg"
+                ]
             }
         ]
     }
