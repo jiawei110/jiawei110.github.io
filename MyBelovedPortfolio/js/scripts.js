@@ -97,7 +97,7 @@ window.addEventListener('keydown', function (e) {
             portfolio_index_listener = portfolio_details.length-1;
         }
         else{
-            portfolio_index_listener++;
+            portfolio_index_listener--;
         }
         portfolio_title.innerHTML = portfolio_details[portfolio_index_listener].title;
         portfolio_decription.innerHTML = portfolio_details[portfolio_index_listener].description;
